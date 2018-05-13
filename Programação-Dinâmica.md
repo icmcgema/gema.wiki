@@ -6,6 +6,7 @@
 * [http://www.spoj.com/problems/SCUBADIV/](http://www.spoj.com/problems/SCUBADIV/)
 * [https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=615](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=615)
 * [https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1884](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1884)
+* [http://www.spoj.com/problems/TRT/](http://www.spoj.com/problems/TRT/)
 
 # Referencias:
 
