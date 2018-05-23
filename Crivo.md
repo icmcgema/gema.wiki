@@ -5,6 +5,7 @@
 * [http://www.spoj.com/problems/VECTAR8/](http://www.spoj.com/problems/VECTAR8/)
 * [https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3194](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&category=24&page=show_problem&problem=3194)
 * [https://uva.onlinejudge.org/external/101/p10139.pdf](https://uva.onlinejudge.org/external/101/p10139.pdf)
+* [http://codeforces.com/contest/566/problem/F](http://codeforces.com/contest/566/problem/F)
 
 # Referencias
 * [https://e-maxx-eng.appspot.com/algebra/sieve-of-eratosthenes.html](https://e-maxx-eng.appspot.com/algebra/sieve-of-eratosthenes.html)
