@@ -1,1 +1,1 @@
-Welcome to the gema1.5 wiki!
+Welcome to the gema wiki!
