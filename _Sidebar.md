@@ -3,3 +3,4 @@
   * [Problemas de Árvore](https://github.com/icmcgema/gema/wiki/Problemas-%C3%81rvore)
 * Gema Bixos
   * [Crivo](https://github.com/icmcgema/gema/wiki/Crivo)
+  * [MST, DSU](https://github.com/icmcgema/gema/wiki/Spanning-Trees,-DSU)
