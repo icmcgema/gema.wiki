@@ -10,10 +10,11 @@
 * [http://codeforces.com/problemset/problem/109/C](http://codeforces.com/problemset/problem/109/C)
 * [http://codeforces.com/problemset/problem/884/E](http://codeforces.com/problemset/problem/884/E)
 * [http://codeforces.com/problemset/problem/939/D](http://codeforces.com/problemset/problem/939/D)
+
 # Contest
 https://www.codepit.io/#/contest/5b182a9fbebc010018a6de1a/view
 
-#Prim (implementacao)
+# Prim (implementacao)
 * [prim.cpp](https://github.com/icmcgema/gema/blob/master/prim.cpp)
 
 # Referencias
