@@ -16,6 +16,7 @@ https://www.codepit.io/#/contest/5b182a9fbebc010018a6de1a/view
 
 # Implementação
 * [prim.cpp](https://github.com/icmcgema/gema/blob/master/prim.cpp)
+* [union_find.cpp](https://github.com/icmcgema/gema/blob/master/union_find.cpp)
 
 # Referencias
 
