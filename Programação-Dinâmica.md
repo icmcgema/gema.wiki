@@ -8,9 +8,6 @@
 * [https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1884](https://uva.onlinejudge.org/index.php?option=onlinejudge&page=show_problem&problem=1884)
 * [http://www.spoj.com/problems/TRT/](http://www.spoj.com/problems/TRT/)
 
-#Implementação
-* [crivo.cpp](https://github.com/icmcgema/gema/blob/master/crivo.cpp)
-
 # Referencias:
 
 * [https://www.quora.com/What-is-the-best-way-to-learn-dynamic-programming](https://www.quora.com/What-is-the-best-way-to-learn-dynamic-programming)
