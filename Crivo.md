@@ -7,6 +7,9 @@
 * [https://uva.onlinejudge.org/external/101/p10139.pdf](https://uva.onlinejudge.org/external/101/p10139.pdf)
 * [http://codeforces.com/contest/566/problem/F](http://codeforces.com/contest/566/problem/F)
 
+# Implementação
+* [crivo.cpp](https://github.com/icmcgema/gema/blob/master/crivo.cpp)
+
 # Contest
 * [https://www.codepit.io/#/contest/5b05b4ad636fa800962e8cd3/view](https://www.codepit.io/#/contest/5b05b4ad636fa800962e8cd3/view)
 
