@@ -13,6 +13,9 @@
 # Contest
 https://www.codepit.io/#/contest/5b182a9fbebc010018a6de1a/view
 
+#Prim (implementacao)
+* [prim.cpp](https://github.com/icmcgema/gema/blob/master/prim.cpp)
+
 # Referencias
 
 * [https://www.cs.princeton.edu/courses/archive/spring13/cos423/lectures/UnionFind.pdf](https://www.cs.princeton.edu/courses/archive/spring13/cos423/lectures/UnionFind.pdf)
