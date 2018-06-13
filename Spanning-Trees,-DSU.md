@@ -14,7 +14,7 @@
 # Contest
 https://www.codepit.io/#/contest/5b182a9fbebc010018a6de1a/view
 
-# Prim (implementacao)
+# Implementação
 * [prim.cpp](https://github.com/icmcgema/gema/blob/master/prim.cpp)
 
 # Referencias
