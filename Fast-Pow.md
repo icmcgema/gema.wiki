@@ -11,6 +11,9 @@
 * (kmp) [http://codeforces.com/problemset/problem/946/F](http://codeforces.com/problemset/problem/946/F)
 * (seg. tree)[http://codeforces.com/problemset/problem/718/C](http://codeforces.com/problemset/problem/718/C)
 
+# Implementacao
+[matrix_power.cpp](https://github.com/danft/CP_algs/blob/master/math/matrix_power.cpp)
+
 # Referencias
 * [https://kukuruku.co/post/the-nth-fibonacci-number-in-olog-n/](https://kukuruku.co/post/the-nth-fibonacci-number-in-olog-n/)
 * [http://fusharblog.com/solving-linear-recurrence-for-programming-contest/](http://fusharblog.com/solving-linear-recurrence-for-programming-contest/)
