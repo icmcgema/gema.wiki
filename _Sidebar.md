@@ -4,3 +4,4 @@
 * Gema Bixos
   * [Crivo](https://github.com/icmcgema/gema/wiki/Crivo)
   * [MST, DSU](https://github.com/icmcgema/gema/wiki/Spanning-Trees,-DSU)
+  * [Exp de Matriz](https://github.com/icmcgema/gema/wiki/Exponenciacao-de-Matriz)
