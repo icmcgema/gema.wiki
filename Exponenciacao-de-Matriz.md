@@ -3,7 +3,7 @@
 * [http://codeforces.com/contest/222/problem/E](http://codeforces.com/contest/222/problem/E)
 * [http://codeforces.com/problemset/problem/691/E](http://codeforces.com/problemset/problem/691/E)
 * [http://codeforces.com/problemset/problem/852/B](http://codeforces.com/problemset/problem/852/B)
-
+* [https://codeforces.com/contest/678/problem/D](https://codeforces.com/contest/678/problem/D)
 * [10229 - Modular Fibonacci](https://uva.onlinejudge.org/index.php?option=com_onlinejudge&Itemid=8&page=show_problem&problem=1170)
 * (coord homog) [https://www.spoj.com/problems/FIBTWIST/](https://www.spoj.com/problems/FIBTWIST/)
 
